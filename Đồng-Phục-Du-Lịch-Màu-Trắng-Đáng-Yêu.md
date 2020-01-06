@@ -8,8 +8,6 @@
 
 ✓ Bước 3. Khách hàng nhận được mẫu thiết kế sẽ tiến hành xem xét và thông báo chốt mẫu với BICI.VN
 
->>> Đừng bỏ lỡ: 15+ mẫu đồng phục du lịch siêu cool 
-
 ✓ Bước 4. BICI.VN và khách hàng tiến hành làm hợp đồng (nếu khách hàng yêu cầu) và đặt cọc bằng tiền mặt
 
 ✓ Bước 5. Tiến hành sản xuất và in ấn. Đối với các đơn áo có số lượng lớn sẽ trả trong vòng 7 ngày, các đơn nhỏ hơn thời gian có thể sớm hơn.
